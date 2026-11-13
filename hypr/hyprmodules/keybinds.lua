@@ -10,6 +10,7 @@ local launcher = "noctalia msg panel-toggle launcher"
 local reboot = "noctalia msg session reboot"
 local lock = "noctalia msg session lock"
 local browser = "firefox"
+local session = "noctalia msg panel-toggle session"
 
 
 ---------------------
@@ -47,7 +48,7 @@ hl.bind(mainMod .. " + D",
 
 -- Manage Session
 hl.bind("CTRL_L + ALT_L + P",
-        hl.dsp.exec_cmd("wlogout")
+        hl.dsp.exec_cmd(session)
 )
 
 
