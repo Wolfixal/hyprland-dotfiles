@@ -60,9 +60,14 @@ hl.bind(mainMod .. " + SPACE",
 )
 
 -- Close window
-local closeWindowBind = hl.bind(mainMod .. " + Q",
-                                hl.dsp.window.close()
-                                )
+hl.bind(mainMod .. " + Q",
+        hl.dsp.window.close()
+)
+
+-- Close window
+hl.bind(mainMod .. " + SHIFT + Q",
+        hl.dsp.window.kill()
+)
 
 -- Fullscreen window
 hl.bind(mainMod .. " + SHIFT + F",
@@ -131,9 +136,8 @@ hl.bind(mainMod .. " + S",
         hl.dsp.exec_cmd('grim -g "0,0 1366x768" - | wl-copy')
 )
 
--- Logout of hyprland
 hl.bind(mainMod .. " + M",
-        hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'")
+        hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'") 
 )
 
 -- Lock screen
