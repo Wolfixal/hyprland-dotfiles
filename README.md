@@ -2,13 +2,13 @@
 Clone repo and past hypr into ~/.config
 
 ### Dependencies
-<li>Noctalia</li>
-<li>Kitty</li>
-<li>Thunar</li>
-<li>Firefox</li>
-<li>grep</li>
-<li>playerctl</li>
-<li>hyprpolkitagent</li>
+  - Noctalia
+  - Kitty
+  - Thunar
+  - Firefox
+  - grep
+  - playerctl
+  - hyprpolkitagent
 
 ### One-line install dependencies for Arch
 ```
