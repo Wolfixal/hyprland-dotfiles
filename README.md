@@ -9,9 +9,9 @@ Clone repo and past hypr into ~/.config
   - grep
   - playerctl
   - hyprpolkitagent
-  - obs-studio
+  - obs-studio (with obs-wayland-hotkeys plugin)
 
 ### One-line install dependencies for Arch
 ```
-sudo pacman -S noctalia kitty thunar firefox grep playerctl hyprpolkitagent obs-studio
+sudo pacman -S noctalia kitty thunar firefox grep playerctl hyprpolkitagent obs-studio && yay -S obs-wayland-hotkeys-git
 ```
